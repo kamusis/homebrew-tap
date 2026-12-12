@@ -5,20 +5,20 @@
 class AxonCli < Formula
   desc "Axon CLI tools"
   homepage "https://github.com/kamusis/axon-cli"
-  version "0.3.17"
+  version "0.3.18"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kamusis/axon-cli/releases/download/v0.3.17/axon_0.3.17_darwin_amd64.tar.gz"
-      sha256 "c5fd5a99129e780f5894b73cca73e3f8909b775ac32694c6aa90af36c6d97256"
+      url "https://github.com/kamusis/axon-cli/releases/download/v0.3.18/axon_0.3.18_darwin_amd64.tar.gz"
+      sha256 "e301d180ecb9119e4b9aa6090c2a22089495f119cb066be146fa664ad57c285b"
 
       define_method(:install) do
         bin.install "axon"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kamusis/axon-cli/releases/download/v0.3.17/axon_0.3.17_darwin_arm64.tar.gz"
-      sha256 "2d3fbb354801022568572ef40422d40faa827164b119e25aba9511b59754bde5"
+      url "https://github.com/kamusis/axon-cli/releases/download/v0.3.18/axon_0.3.18_darwin_arm64.tar.gz"
+      sha256 "c7db213b8e1afff4d130cb29504aa1bed4dc2a799f2c9a3485033b53078f8236"
 
       define_method(:install) do
         bin.install "axon"
@@ -28,15 +28,15 @@ class AxonCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kamusis/axon-cli/releases/download/v0.3.17/axon_0.3.17_linux_amd64.tar.gz"
-      sha256 "e3c0fb84d9b5e6582c54dfe9d449ba103d15b73b1879cb719dbf2c21e736e2d9"
+      url "https://github.com/kamusis/axon-cli/releases/download/v0.3.18/axon_0.3.18_linux_amd64.tar.gz"
+      sha256 "5d0bb44621daafea22bf9fb57d4adde06645474a5b9359283bc8fe49ce091bb9"
       define_method(:install) do
         bin.install "axon"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kamusis/axon-cli/releases/download/v0.3.17/axon_0.3.17_linux_arm64.tar.gz"
-      sha256 "933961f05adfcd416b668ff607e622eb342e73dc686b3d1bab2f1a568f4e0aae"
+      url "https://github.com/kamusis/axon-cli/releases/download/v0.3.18/axon_0.3.18_linux_arm64.tar.gz"
+      sha256 "d54d61c6e10e02d4ca111ede2ff2cb6b6b274ac5f77bbc6eb10d8c10ce418fab"
       define_method(:install) do
         bin.install "axon"
       end
